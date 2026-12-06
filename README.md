@@ -25,7 +25,7 @@ Estou sempre em busca de novos conhecimentos, desafios e oportunidades para colo
 
 ---
 
-🧠 O que eu faço
+## 🧠 O que eu faço
 
 - 💻 Desenvolvimento de interfaces web
 - 🎨 Criação e estilização de páginas com HTML e CSS
