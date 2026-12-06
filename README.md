@@ -9,7 +9,7 @@ Estou sempre em busca de novos conhecimentos, desafios e oportunidades para colo
 
 ---
 
-## 🌐 Where to find me
+## 🌐 Onde me encontrar
 
 <p align="left">
 <a href="https://github.com/luisdavi267">
