@@ -12,8 +12,8 @@ Estou sempre em busca de novos conhecimentos, desafios e oportunidades para colo
 ## 🌐 Where to find me
 
 <p align="left">
-  <a href="https://github.com/herbertcarnaubadesouza">
-    <img src="https://img.shields.io/badge/GitHub-HERBERTCARNAUBADESOUZA-181717?style=for-the-badge&logo=github" />
+<a href="https://github.com/luisdavi267">
+  <img src="https://img.shields.io/badge/GitHub-LUIS%20DAVI%20267-181717?style=for-the-badge&logo=github" />
   </a>
   <a href="https://instagram.com/oreidosites">
     <img src="https://img.shields.io/badge/Instagram-@OREIDOSITES-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
@@ -23,7 +23,6 @@ Estou sempre em busca de novos conhecimentos, desafios e oportunidades para colo
   </a>
 <a href="https://youtube.com/@luisdavicamposdomingos9727">
   <img src="https://img.shields.io/badge/YouTube-Luis%20Davi-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-</a>
   </a>
 </p>
 
