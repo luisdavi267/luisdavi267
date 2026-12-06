@@ -1,12 +1,11 @@
 # Hi 👋, I'm Luis Davi
 
-🚀 **Senior Software Engineer | JavaScript & .NET Specialist**  
-🇧🇷 Brazil
+🚀 **Estudante de Programação| Desenvolvedor Front-End em formação**  
+🇧🇷 Brasil
 
-I build **scalable products**, **SaaS platforms**, and **high-performance web systems**.  
-I’m deeply focused on **architecture, performance, clean code, and business-driven solutions**.
-
-I also create content and share knowledge on **software development, SaaS, and tech entrepreneurship**.
+Estou iniciando minha jornada no mundo da programação, com foco em desenvolvimento Front-end e tecnologias web.
+Atualmente, estou aprendendo a criar páginas e interfaces, desenvolvendo meus conhecimentos em HTML, CSS e JavaScript.
+Estou sempre em busca de novos conhecimentos, desafios e oportunidades para colocar em prática tudo o que venho aprendendo.
 
 ---
 
