@@ -1,4 +1,4 @@
-# Hi 👋, I'm Luis Davi
+# Olá 👋, sou Luis Davi
 
 🚀 **Estudante de Programação| Desenvolvedor Front-End em formação**  
 🇧🇷 Brasil
