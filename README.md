@@ -25,16 +25,16 @@ Estou sempre em busca de novos conhecimentos, desafios e oportunidades para colo
 
 ---
 
-## 🧠 What I do
+🧠 O que eu faço
 
--   🏗️ SaaS & High-scale systems
--   ⚡ Performance optimization
--   🧩 Clean architecture & system design
--   🔐 Secure APIs & authentication
--   💳 Payments, subscriptions & business logic
--   🤖 Automation & integrations
--   📊 Dashboards & analytics
--   🎓 Teaching & mentoring developers
+- 💻 Desenvolvimento de interfaces web
+- 🎨 Criação e estilização de páginas com HTML e CSS
+- ⚡ Desenvolvimento com JavaScript
+- 📱 Criação de layouts responsivos
+- 🧩 Estruturação e organização de código
+- 🔧 Utilização de Git e GitHub para versionamento
+- 🚀 Desenvolvimento de projetos Front-end
+- 📚 Aprendizado contínuo e aprimoramento das minhas habilidades
 
 ---
 
