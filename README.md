@@ -66,3 +66,13 @@ Estou sempre em busca de novos conhecimentos, desafios e oportunidades para colo
   <img height="170" src="https://github-stats-extended.vercel.app/api?username=luisdavi267&show_icons=true&theme=tokyonight" />
   <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=luisdavi267&layout=donut&theme=tokyonight" />
 </p>
+
+---
+
+## 🟩 Calendário de Contribuições
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/luisdavi267" alt="Gráfico de contribuições de Luis Davi" width="100%" />
+</p>
+
+---
